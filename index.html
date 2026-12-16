@@ -6,6 +6,20 @@
 <title>Khumbi: real mushroom powder</title>
 <meta name="claude:search" content="Bold dark website for Khumbi, a sun-dried mushroom powder from Bengal, built around the message: don't be a puppet to food marketing. Huge condensed headlines with letter-by-letter reveals over a spotlit clear glass jar with a floor reflection; as you scroll, puppet strings are cut, the black lid unscrews, feature callouts appear, and a spoon sprinkles powder over a bowl of dal. Sections cover reading food labels, vitamin D from sun-dried mushrooms, nine ingredients, the farm, free samples and WhatsApp ordering. Like a premium food brand launch page.">
 <meta name="description" content="Don't be a puppet to food marketing. Khumbi is sun-dried mushroom powder with natural vitamin D and nine ingredients you can name. Made in small batches in Bengal.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khumbi">
+<meta property="og:title" content="Khumbi: real mushroom powder">
+<meta property="og:description" content="Don't be a puppet to food marketing. Sun-dried mushroom powder with natural vitamin D and nine ingredients you can name. Made in small batches in Bengal.">
+<meta property="og:url" content="https://www.khumbi.in/">
+<meta property="og:image" content="https://www.khumbi.in/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khumbi glass jar under a spotlight with the headline Don't be a puppet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.khumbi.in/og.jpg">
+<meta name="theme-color" content="#0D0A08">
+<meta name="color-scheme" content="dark">
+<script>{const u=navigator.userAgent;if(!/(Chrome|Edg)\//.test(u)||/SamsungBrowser|; wv\)|FBAN|FBAV|Instagram|CriOS|iPhone|iPad|OPR\//.test(u))document.documentElement.classList.add('lite')}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@1,9..144,300;1,9..144,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,6 +43,7 @@ section{padding:120px 0;position:relative}
 .card:hover{border-color:rgba(245,165,36,.45);transform:translateY(-4px)}
 a:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--sa);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.lite .tex,.lite .refl,.lite .motes{display:none}
 </style>
 </head>
 <body>
@@ -162,17 +177,19 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14px;color:var(--dark)}
         <radialGradient id="gFloor"><stop offset="0" stop-color="#F5A524" stop-opacity=".10"/><stop offset="1" stop-color="#F5A524" stop-opacity="0"/></radialGradient>
         <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
         <mask id="mFade" maskUnits="userSpaceOnUse" x="0" y="506" width="600" height="94"><rect x="0" y="506" width="600" height="94" fill="url(#gFade)"/></mask>
+        <radialGradient id="gShadow"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gPuff"><stop offset="0" stop-color="#b08a62" stop-opacity=".9"/><stop offset="1" stop-color="#b08a62" stop-opacity="0"/></radialGradient>
         <clipPath id="bodyClip"><path d="M150 300C132 302 125 312 125 330V484Q125 506 150 506H290Q315 506 315 484V330C315 312 308 302 290 300Z"/></clipPath>
       </defs>
       <circle cx="300" cy="330" r="290" fill="url(#gGlow)"/>
       <ellipse cx="300" cy="530" rx="300" ry="46" fill="url(#gFloor)"/>
       <g id="bowl" opacity="0"><g transform="translate(14 0)">
-        <ellipse cx="430" cy="553" rx="112" ry="10" fill="#000" opacity=".4" filter="url(#soft)"/>
+        <ellipse cx="430" cy="553" rx="122" ry="14" fill="url(#gShadow)" opacity=".8"/>
         <path d="M320 468Q324 552 430 552Q536 552 540 468Z" fill="url(#gBowl)"/>
         <path d="M334 498Q350 538 410 545" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="4" stroke-linecap="round"/>
         <ellipse cx="430" cy="468" rx="110" ry="25" fill="#8a6024"/>
         <ellipse cx="430" cy="467" rx="110" ry="25" fill="none" stroke="#f6dc9a" stroke-width="3"/><ellipse cx="430" cy="469" rx="104" ry="22" fill="none" stroke="#5a3a10" stroke-opacity=".6" stroke-width="2"/>
-        <ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#gDal)"/><ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#pDal)" opacity=".85"/><ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#gDalShade)"/>
+        <ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#gDal)"/><ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#pDal)" opacity=".85" class="tex"/><ellipse cx="430" cy="473" rx="100" ry="19" fill="url(#gDalShade)"/>
         <g fill="#5a3a1c"><ellipse cx="392" cy="470" rx="3.2" ry="1.2" transform="rotate(20 392 470)"/><ellipse cx="455" cy="476" rx="3.2" ry="1.2" transform="rotate(-30 455 476)"/><ellipse cx="470" cy="466" rx="3.2" ry="1.2" transform="rotate(60 470 466)"/><ellipse cx="412" cy="481" rx="3.2" ry="1.2" transform="rotate(-10 412 481)"/><ellipse cx="438" cy="463" rx="3.2" ry="1.2" transform="rotate(40 438 463)"/></g>
         <g fill="#b3301c"><circle cx="405" cy="464" r="2"/><circle cx="478" cy="478" r="1.6"/></g>
         <g fill="#4f7a2a"><path d="M446 482q6-8 12-2q-6 6-12 2z"/><path d="M380 476q5-7 11-2q-5 5-11 2z"/></g>
@@ -180,9 +197,9 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14px;color:var(--dark)}
         <g id="steam" fill="none" stroke="#E9DCC6" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"><path d="M398 440c-10-14 10-22 0-38"/><path d="M430 432c-10-14 10-22 0-38"/><path d="M462 440c-10-14 10-22 0-38"/></g>
         <text x="430" y="586" text-anchor="middle" font-size="14" fill="#A99C8B" font-family="Inter Tight,sans-serif">Tonight's dal</text>
       </g></g>
-      <ellipse id="sps" cx="400" cy="470" rx="24" ry="5" fill="#3a1f05" opacity="0" filter="url(#soft)"/>
+      <ellipse id="sps" cx="400" cy="470" rx="28" ry="6" fill="url(#gShadow)" opacity="0"/>
       <g id="jarB">
-        <ellipse cx="220" cy="511" rx="110" ry="10" fill="#000" opacity=".4" filter="url(#soft)"/>
+        <ellipse cx="220" cy="511" rx="120" ry="14" fill="url(#gShadow)" opacity=".8"/>
         <path d="M150 300C132 302 125 312 125 330V484Q125 506 150 506H290Q315 506 315 484V330C315 312 308 302 290 300Z" fill="#fff" fill-opacity=".08"/>
         <rect x="150" y="268" width="140" height="34" fill="#fff" fill-opacity=".07"/>
         <ellipse cx="220" cy="268" rx="70" ry="9" fill="#e6e2da" fill-opacity=".12" stroke="#b9c0c2" stroke-opacity=".8" stroke-width="2"/>
@@ -192,7 +209,7 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14px;color:var(--dark)}
           <path d="M70 -1.5L218 -4" stroke="#fff" stroke-opacity=".85" stroke-width="1.4" stroke-linecap="round"/>
           <ellipse rx="31" ry="15" fill="url(#gSteel)" stroke="#7d7a74" stroke-width=".8"/>
           <ellipse cx="-1" cy="-2" rx="26" ry="10" fill="url(#gSteelIn)"/>
-          <g id="heap" transform="scale(0)"><path d="M-25 -3Q-14 -24 2 -25Q18 -22 24 -3Q0 2 -25 -3Z" fill="url(#gHeap)"/><path d="M-25 -3Q-14 -24 2 -25Q18 -22 24 -3Q0 2 -25 -3Z" fill="url(#pPow)" opacity=".85"/></g>
+          <g id="heap" transform="scale(0)"><path d="M-25 -3Q-14 -24 2 -25Q18 -22 24 -3Q0 2 -25 -3Z" fill="url(#gHeap)"/><path d="M-25 -3Q-14 -24 2 -25Q18 -22 24 -3Q0 2 -25 -3Z" fill="url(#pPow)" opacity=".85" class="tex"/></g>
           <path d="M-20 -7Q-6 -12 10 -10" stroke="#fff" stroke-opacity=".7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
         </g>
       <g id="jar">
@@ -201,9 +218,9 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14px;color:var(--dark)}
           <path d="M140 100H300M220 78V124" stroke="#B98A55" stroke-width="7"/>
         </g>
         <g id="pw"><path d="M131 318H309V482Q309 494 296 494H144Q131 494 131 482Z" fill="url(#gPowder)"/>
-        <path d="M131 318H309V482Q309 494 296 494H144Q131 494 131 482Z" fill="url(#pPow)" opacity=".75"/>
+        <path d="M131 318H309V482Q309 494 296 494H144Q131 494 131 482Z" fill="url(#pPow)" opacity=".75" class="tex"/>
         <ellipse cx="220" cy="318" rx="89" ry="6" fill="#b38b62"/>
-        <ellipse cx="220" cy="318" rx="89" ry="6" fill="url(#pPow)" opacity=".8"/></g>
+        <ellipse cx="220" cy="318" rx="89" ry="6" fill="url(#pPow)" opacity=".8" class="tex"/></g>
         <path d="M150 300C132 302 125 312 125 330V484Q125 506 150 506H290Q315 506 315 484V330C315 312 308 302 290 300Z" fill="url(#gGlass)" stroke="#a3adb0" stroke-opacity=".7" stroke-width="1.5"/>
         <path d="M127 490Q220 498 313 490V484Q313 506 290 506H150Q127 506 127 484Z" fill="#fff" fill-opacity=".35"/>
         <ellipse cx="220" cy="501" rx="82" ry="3.5" fill="#fff" opacity=".45"/>
@@ -233,8 +250,8 @@ nav .btn{min-height:44px;padding:0 20px;font-size:14px;color:var(--dark)}
           <path d="M160 224Q190 218 222 218" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/>
         </g>
       </g>
-      <g mask="url(#mFade)" opacity=".2"><use href="#jar" transform="matrix(1 0 0 -1 0 1012)"/></g>
-      <ellipse id="puff" cx="439" cy="458" rx="46" ry="14" fill="#b08a62" opacity="0" filter="url(#soft)"/>
+      <g class="refl" mask="url(#mFade)" opacity=".2"><use href="#jar" transform="matrix(1 0 0 -1 0 1012)"/></g>
+      <ellipse id="puff" cx="439" cy="458" rx="54" ry="18" fill="url(#gPuff)" opacity="0"/>
       <g id="dust"></g>
     </svg>
       <span class="chip l" style="top:55%;transition-delay:.05s"><i></i>Sun-dried in Bengal</span>
